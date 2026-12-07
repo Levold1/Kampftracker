@@ -4,7 +4,7 @@ import random
 import tkinter as tk
 from tkinter import messagebox, simpledialog, ttk
 
-from encounter import DIFFICULTIES, adjusted_xp, difficulty, total_xp
+from encounter import adjusted_xp, difficulty, equivalent_cr, total_cr, total_xp
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_FILE = os.path.join(BASE_DIR, "monsters.json")
@@ -170,10 +170,12 @@ class MonsterApp(tk.Tk):
             self.diff_detail.config(text="")
             return
         label, xp, th = difficulty(self.party_size.get(), self.party_level.get(), self.encounter)
-        self.diff_label.config(text=f"Schwierigkeit: {label}")
+        cr_sum = total_cr(self.encounter)
+        cr_eq = equivalent_cr(xp)
+        self.diff_label.config(text=f"Schwierigkeit: {label}  |  HG gesamt: {cr_sum:g} (≈ HG {cr_eq})")
         self.diff_detail.config(
             text=f"Monster-XP gesamt: {total_xp(self.encounter)}\n"
-                 f"Angepasst (x{len(self.encounter)} Monster): {xp} XP\n"
+                 f"Angepasst ({len(self.encounter)} Monster): {xp} XP\n"
                  f"Schwellen Gruppe (Leicht/Mittel/Schwer/Tödlich):\n"
                  f"{th[0]} / {th[1]} / {th[2]} / {th[3]} XP")
 

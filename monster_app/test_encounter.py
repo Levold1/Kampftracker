@@ -38,3 +38,10 @@ label, _, _ = difficulty(4, 3, [monsters["Goblin Boss"], monsters["Goblin Warrio
 check(label == "Leicht", "5 Goblins vs 4x Stufe 3 = Leicht (700 >= 600)")
 
 print("Alle Tests bestanden.")
+
+from encounter import total_cr, equivalent_cr
+check(abs(total_cr(four_goblins) - 0.5) < 1e-9, "HG-Summe 4x Goblin Minion = 0.5")
+check(equivalent_cr(200) == "1", "200 XP angepasst ≈ HG 1")
+check(equivalent_cr(5900) == "10", "5900 XP angepasst ≈ HG 10")
+check(equivalent_cr(0) == "0", "0 XP ≈ HG 0")
+print("CR-Tests bestanden.")
