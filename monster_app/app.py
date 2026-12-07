@@ -5,6 +5,7 @@ import tkinter as tk
 from tkinter import messagebox, simpledialog, ttk
 
 from encounter import adjusted_xp, difficulty, equivalent_cr, total_cr, total_xp
+from treasure import load_treasure, roll_coins, roll_magic_item, roll_trinket
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_FILE = os.path.join(BASE_DIR, "monsters.json")
@@ -84,6 +85,20 @@ class MonsterApp(tk.Tk):
         ttk.Label(right, text=f"Runde: {self.round}").pack(anchor="w")
         self.round_label = right.winfo_children()[-1]
         ttk.Button(right, text="Nächste Runde (neu würfeln)", command=self.next_round).pack(fill="x", pady=2)
+        ttk.Separator(right).pack(fill="x", pady=8)
+        ttk.Label(right, text="Schatzgenerator (SRD)").pack(anchor="w")
+        rar_frame = ttk.Frame(right)
+        rar_frame.pack(fill="x", pady=2)
+        ttk.Label(rar_frame, text="Seltenheit:").pack(side="left")
+        self.rarity_var = tk.StringVar(value="zufällig")
+        ttk.Combobox(rar_frame, textvariable=self.rarity_var, state="readonly", width=12,
+                     values=["zufällig", "common", "uncommon", "rare", "very rare", "legendary"]).pack(side="left", padx=4)
+        coin_frame = ttk.Frame(right)
+        coin_frame.pack(fill="x", pady=2)
+        ttk.Label(coin_frame, text="Münzen (GP):").pack(side="left")
+        self.coin_var = tk.StringVar(value="2d6x10")
+        ttk.Entry(coin_frame, textvariable=self.coin_var, width=10).pack(side="left", padx=4)
+        ttk.Button(right, text="Schatz würfeln", command=self.open_treasure).pack(fill="x", pady=2)
 
         bottom = ttk.Frame(self)
         bottom.pack(fill="both", expand=True, padx=8, pady=6)
@@ -249,6 +264,37 @@ class MonsterApp(tk.Tk):
         amount = self.dmg_var.get()
         c["hp"] = max(0, min(c["max_hp"], c["hp"] - amount))
         self.refresh_tracker()
+
+    def open_treasure(self):
+        self.treasure_data = load_treasure()
+        win = tk.Toplevel(self)
+        win.title("Schatzgenerator (SRD)")
+        win.geometry("420x260")
+        self.treasure_text = tk.Text(win, wrap="word", height=10)
+        self.treasure_text.pack(fill="both", expand=True, padx=8, pady=8)
+        ttk.Button(win, text="Neu würfeln", command=lambda: self.roll_treasure(win)).pack(pady=4)
+        self.roll_treasure(win)
+
+    def roll_treasure(self, win):
+        t = roll_trinket(self.treasure_data)
+        item = roll_magic_item(self.treasure_data, self.rarity_var.get())
+        coin_expr = self.coin_var.get().lower().replace("x", "*")
+        coins = 0
+        try:
+            if "*" in coin_expr:
+                dice, mult = coin_expr.split("*")
+                coins = roll_coins(dice, int(mult or 10))
+            else:
+                coins = roll_coins(coin_expr, 1)
+        except Exception:
+            coins = 0
+        lines = [
+            f"Trinket (W100 = {t['roll']}): {t['text']}",
+            f"Magischer Gegenstand ({item['rarity']}): {item['name']} ({item['category']})",
+            f"Münzen: {coins} GP  (Wurf: {self.coin_var.get()})",
+        ]
+        self.treasure_text.delete("1.0", "end")
+        self.treasure_text.insert("1.0", "\n\n".join(lines))
 
     def set_hp(self):
         c = self._selected_combatant()

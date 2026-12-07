@@ -1,0 +1,1576 @@
+{
+ "trinkets": [
+  {
+   "roll": "01",
+   "text": "A mummified goblin hand"
+  },
+  {
+   "roll": "02",
+   "text": "A crystal that faintly glows in moonlight"
+  },
+  {
+   "roll": "03",
+   "text": "A gold coin minted in an unknown land"
+  },
+  {
+   "roll": "04",
+   "text": "A diary written in a language you don’t know"
+  },
+  {
+   "roll": "05",
+   "text": "A brass ring that never tarnishes"
+  },
+  {
+   "roll": "06",
+   "text": "An old chess piece made from glass"
+  },
+  {
+   "roll": "07",
+   "text": "A pair of knucklebone dice, each with a skull symbol on the side that would normally show six pips"
+  },
+  {
+   "roll": "08",
+   "text": "A small idol depicting a nightmarish creature that gives you unsettling dreams when you sleep near it"
+  },
+  {
+   "roll": "09",
+   "text": "A lock of someone’s hair"
+  },
+  {
+   "roll": "10",
+   "text": "Constitution saving throw. If you succeed, your Hit Points instead change to a number equal to twice your Barbarian level. Each time you use this feature after the first, the DC increases by 5. When you finish a Short or Long Rest, the DC resets to 10. Level 13: Improved Brutal Strike You have honed new ways to attack furiously. The following effects are now among your Brutal Strike options. Staggering Blow. The target has Disadvantage on the next saving throw it makes, and it can’t make Opportunity Attacks until the start of your next turn. Sundering Blow. Before the start of your next turn, the next attack roll made by another creature against the target gains a +5 bonus to the roll. An attack roll can gain only one Sundering Blow bonus. Level 15: Persistent Rage When you roll Initiative, you can regain all ex- pended uses of Rage. After you regain uses of Rage in this way, you can’t do so again until you finish a Long Rest. In addition, your Rage is so fierce that it now lasts for 10 minutes without you needing to do anything to extend it from round to round. Your Rage ends early if you have the Unconscious condition (not just the Incapacitated condition) or don Heavy armor. Level 17: Improved Brutal Strike The extra damage of your Brutal Strike increases to 2d10. In addition, you can use two different Brutal Strike effects whenever you use your Brutal Strike feature. Level 18: Indomitable Might If your total for a Strength check or Strength saving throw is less than your Strength score, you can use that score in place of the total. Level 19: Epic Boon You gain an Epic Boon feat (see “Feats”) or another feat of your choice for which you qualify. Boon of Irresistible Offense is recommended. Level 20: Primal Champion You embody primal power. Your Strength and Con- stitution scores increase by 4, to a maximum of 25. Barbarian Subclass: Path of the Berserker Channel Rage into Violent Fury Barbarians who walk the Path of the Berserker direct their Rage primarily toward violence. Their path is one of untrammeled fury, and they thrill in the chaos of battle as they allow their Rage to seize and empower them. Level 3: Frenzy If you use Reckless Attack while your Rage is active, you deal extra damage to the first target you hit on your turn with a Strength-based attack. To deter- mine the extra damage, roll a number of d6s equal to your Rage Damage bonus, and add them together. The damage has the same type as the weapon or Unarmed Strike used for the attack. Level 6: Mindless Rage You have Immunity to the Charmed and Fright- ened conditions while your Rage is active. If you’re Charmed or Frightened when you enter your Rage, the condition ends on you. Level 10: Retaliation When you take damage from a creature that is within 5 feet of you, you can take a Reaction to make one melee attack against that creature, using a weapon or an Unarmed Strike. Level 14: Intimidating Presence As a Bonus Action, you can strike terror into others with your menacing presence and primal power. When you do so, each creature of your choice in a 30-foot Emanation originating from you must make a Wisdom saving throw (DC 8 plus your Strength modifier and Proficiency Bonus). On a failed save, a creature has the Frightened condition for 1 min- ute. At the end of each of the Frightened creature’s turns, the creature repeats the save, ending the ef- fect on itself on a success. Once you use this feature, you can’t use it again until you finish a Long Rest unless you expend a use of your Rage (no action required) to restore your use of it."
+  },
+  {
+   "roll": "11",
+   "text": "+4 Relentless Rage 4 +3 4"
+  },
+  {
+   "roll": "12",
+   "text": "+4 Ability Score Improvement 5 +3 4"
+  },
+  {
+   "roll": "13",
+   "text": "+5 Improved Brutal Strike 5 +3 4"
+  },
+  {
+   "roll": "14",
+   "text": "+5 Subclass feature 5 +3 4"
+  },
+  {
+   "roll": "15",
+   "text": "feet until the start of your next turn. A target can be affected by only one Hamstring Blow at a time— the most recent one. Level 11: Relentless Rage Your Rage can keep you fighting despite grievous wounds. If you drop to 0 Hit Points while your Rage is active and don’t die outright, you can make a DC"
+  },
+  {
+   "roll": "16",
+   "text": "+5 Ability Score Improvement 5 +4 4"
+  },
+  {
+   "roll": "17",
+   "text": "+6 Improved Brutal Strike 6 +4 4"
+  },
+  {
+   "roll": "18",
+   "text": "+6 Indomitable Might 6 +4 4"
+  },
+  {
+   "roll": "19",
+   "text": "+6 Epic Boon 6 +4 4"
+  },
+  {
+   "roll": "20",
+   "text": "+6 Primal Champion 6 +4 4 System Reference Document 5.2.1"
+  },
+  {
+   "roll": "21",
+   "text": "A gnome-crafted music box that plays a song you dimly remember from your childhood"
+  },
+  {
+   "roll": "22",
+   "text": "A wooden statuette of a smug halfling"
+  },
+  {
+   "roll": "23",
+   "text": "A brass orb etched with strange runes"
+  },
+  {
+   "roll": "24",
+   "text": "A multicolored stone disk"
+  },
+  {
+   "roll": "25",
+   "text": "A silver icon of a raven"
+  },
+  {
+   "roll": "26",
+   "text": "A bag containing forty-seven teeth, one of which is rotten"
+  },
+  {
+   "roll": "27",
+   "text": "1d100 Trinket"
+  },
+  {
+   "roll": "28",
+   "text": "Classes Barbarian Core Barbarian Traits Primary Ability Strength Hit Point Die D12 per Barbarian level Saving Throw Proficiencies Strength and Constitution Skill Proficiencies Choose 2: Animal Handling, Athletics, Intimidation, Na- ture, Perception, or Survival Weapon Proficiencies Simple and Martial weapons Armor Training Light and Medium armor and Shields Starting Equipment Choose A or B: (A) Greataxe, 4 Handaxes, Explorer’s Pack, and 15 GP; or (B) 75 GP Becoming a Barbarian … As a Level 1 Character • Gain all the traits in the Core Barbarian Traits table. • Gain the Barbarian’s level 1 features, which are listed in the Barbarian Features table. As a Multiclass Character • Gain the following traits from the Core Barbarian Traits table: Hit Point Die, proficiency with Mar- tial weapons, and training with Shields. • Gain the Barbarian’s level 1 features, which are listed in the Barbarian Features table. Barbarian Class Features As a Barbarian, you gain the following class features when you reach the specified Barbarian levels. These features are listed in the Barbarian Features table. Level 1: Rage You can imbue yourself with a primal power called Rage, a force that grants you extraordinary might and resilience. You can enter it as a Bonus Action if you aren’t wearing Heavy armor. You can enter your Rage the number of times shown for your Barbarian level in the Rages column of the Barbarian Features table. You regain one ex- pended use when you finish a Short Rest, and you regain all expended uses when you finish a Long Rest. Barbarian Features Level Proficiency Bonus Class Features Rages Rage Damage Weapon Mastery 1 +2 Rage, Unarmored Defense, Weapon Mastery 2 +2 2 2 +2 Danger Sense, Reckless Attack 2 +2 2 3 +2 Barbarian Subclass, Primal Knowledge 3 +2 2 4 +2 Ability Score Improvement 3 +2 3 5 +3 Extra Attack, Fast Movement 3 +2 3 6 +3 Subclass feature 4 +2 3 7 +3 Feral Instinct, Instinctive Pounce 4 +2 3 8 +3 Ability Score Improvement 4 +2 3 9 +4 Brutal Strike 4 +3 3"
+  },
+  {
+   "roll": "29",
+   "text": "While active, your Rage follows the rules below. Damage Resistance. You have Resistance to Blud- geoning, Piercing, and Slashing damage. Rage Damage. When you make an attack using Strength—with either a weapon or an Unarmed Strike—and deal damage to the target, you gain a bonus to the damage that increases as you gain levels as a Barbarian, as shown in the Rage Damage column of the Barbarian Features table. Strength Advantage. You have Advantage on Strength checks and Strength saving throws. No Concentration or Spells. You can’t maintain Concentration, and you can’t cast spells. Duration. The Rage lasts until the end of your next turn, and it ends early if you don Heavy armor or have the Incapacitated condition. If your Rage is still active on your next turn, you can extend the Rage for another round by doing one of the following: • Make an attack roll against an enemy. • Force an enemy to make a saving throw. • Take a Bonus Action to extend your Rage. Each time the Rage is extended, it lasts until the end of your next turn. You can maintain a Rage for up to"
+  },
+  {
+   "roll": "30",
+   "text": "Hamstring Blow. The target’s Speed is reduced by"
+  },
+  {
+   "roll": "31",
+   "text": "A silver badge that is a five-pointed star"
+  },
+  {
+   "roll": "32",
+   "text": "A knife that belonged to a relative"
+  },
+  {
+   "roll": "33",
+   "text": "A glass vial filled with nail clippings"
+  },
+  {
+   "roll": "34",
+   "text": "A rectangular metal device with two tiny metal cups on one end that throws sparks when wet System Reference Document 5.2.1"
+  },
+  {
+   "roll": "35",
+   "text": "A white, sequined glove sized for a human"
+  },
+  {
+   "roll": "36",
+   "text": "A vest with one hundred tiny pockets"
+  },
+  {
+   "roll": "37",
+   "text": "A weightless stone"
+  },
+  {
+   "roll": "38",
+   "text": "A sketch of a goblin"
+  },
+  {
+   "roll": "39",
+   "text": "An empty glass vial that smells of perfume"
+  },
+  {
+   "roll": "40",
+   "text": "A gemstone that looks like a lump of coal when examined by anyone but you"
+  },
+  {
+   "roll": "41",
+   "text": "A scrap of cloth from an old banner"
+  },
+  {
+   "roll": "42",
+   "text": "A rank insignia from a lost legionnaire"
+  },
+  {
+   "roll": "43",
+   "text": "A silver bell without a clapper"
+  },
+  {
+   "roll": "44",
+   "text": "A mechanical canary inside a lamp"
+  },
+  {
+   "roll": "45",
+   "text": "A miniature chest carved to look like it has nu- merous feet on the bottom"
+  },
+  {
+   "roll": "46",
+   "text": "A dead sprite inside a clear glass bottle"
+  },
+  {
+   "roll": "47",
+   "text": "A metal can that has no opening but sounds as if it is filled with liquid, sand, spiders, or broken glass (your choice)"
+  },
+  {
+   "roll": "48",
+   "text": "A glass orb filled with water, in which swims a clockwork goldfish"
+  },
+  {
+   "roll": "49",
+   "text": "A silver spoon with an M engraved on the handle"
+  },
+  {
+   "roll": "50",
+   "text": "A whistle made from gold-colored wood"
+  },
+  {
+   "roll": "51",
+   "text": "A dead scarab beetle the size of your hand"
+  },
+  {
+   "roll": "52",
+   "text": "Two toy soldiers, one missing a head"
+  },
+  {
+   "roll": "53",
+   "text": "A small box filled with different-sized buttons"
+  },
+  {
+   "roll": "54",
+   "text": "A candle that can’t be lit"
+  },
+  {
+   "roll": "55",
+   "text": "A miniature cage with no door"
+  },
+  {
+   "roll": "56",
+   "text": "An old key"
+  },
+  {
+   "roll": "57",
+   "text": "An indecipherable treasure map"
+  },
+  {
+   "roll": "58",
+   "text": "A hilt from a broken sword"
+  },
+  {
+   "roll": "59",
+   "text": "A rabbit’s foot"
+  },
+  {
+   "roll": "60",
+   "text": "A glass eye"
+  },
+  {
+   "roll": "61",
+   "text": "A cameo of a hideous person"
+  },
+  {
+   "roll": "62",
+   "text": "A silver skull the size of a coin"
+  },
+  {
+   "roll": "63",
+   "text": "An alabaster mask"
+  },
+  {
+   "roll": "64",
+   "text": "A cone of sticky black incense that stinks"
+  },
+  {
+   "roll": "65",
+   "text": "A nightcap that gives you pleasant dreams when you wear it"
+  },
+  {
+   "roll": "66",
+   "text": "A single caltrop made from bone"
+  },
+  {
+   "roll": "67",
+   "text": "A gold monocle frame without the lens"
+  },
+  {
+   "roll": "68",
+   "text": "A 1-inch cube, each side a different color"
+  },
+  {
+   "roll": "69",
+   "text": "A crystal doorknob"
+  },
+  {
+   "roll": "70",
+   "text": "A packet filled with pink dust"
+  },
+  {
+   "roll": "71",
+   "text": "A fragment of a beautiful song, written as mu- sical notes on two pieces of parchment"
+  },
+  {
+   "roll": "72",
+   "text": "A silver teardrop earring containing a real teardrop 1d100 Trinket"
+  },
+  {
+   "roll": "73",
+   "text": "An eggshell painted with scenes of misery in disturbing detail"
+  },
+  {
+   "roll": "74",
+   "text": "A fan that, when unfolded, shows a sleepy cat"
+  },
+  {
+   "roll": "75",
+   "text": "A set of bone pipes"
+  },
+  {
+   "roll": "76",
+   "text": "A four-leaf clover pressed inside a book dis- cussing manners and etiquette"
+  },
+  {
+   "roll": "77",
+   "text": "A sheet of parchment upon which is drawn a mechanical contraption"
+  },
+  {
+   "roll": "78",
+   "text": "An ornate scabbard that fits no blade you have found"
+  },
+  {
+   "roll": "79",
+   "text": "An invitation to a party where a murder happened"
+  },
+  {
+   "roll": "80",
+   "text": "A bronze pentacle with an etching of a rat’s head in its center"
+  },
+  {
+   "roll": "81",
+   "text": "A purple handkerchief embroidered with the name of an archmage"
+  },
+  {
+   "roll": "82",
+   "text": "Half a floor plan for a temple, a castle, or an- other structure"
+  },
+  {
+   "roll": "83",
+   "text": "A bit of folded cloth that, when unfolded, turns into a stylish cap"
+  },
+  {
+   "roll": "84",
+   "text": "A receipt of deposit at a bank in a far-off city"
+  },
+  {
+   "roll": "85",
+   "text": "A diary with seven missing pages"
+  },
+  {
+   "roll": "86",
+   "text": "An empty silver snuffbox bearing the inscrip- tion “dreams” on its lid"
+  },
+  {
+   "roll": "87",
+   "text": "An iron holy symbol devoted to an unknown god"
+  },
+  {
+   "roll": "88",
+   "text": "A book about a legendary hero’s rise and fall, with the last chapter missing"
+  },
+  {
+   "roll": "89",
+   "text": "A vial of dragon blood"
+  },
+  {
+   "roll": "90",
+   "text": "An ancient arrow of elven design"
+  },
+  {
+   "roll": "91",
+   "text": "A needle that never bends"
+  },
+  {
+   "roll": "92",
+   "text": "An ornate brooch of dwarven design"
+  },
+  {
+   "roll": "93",
+   "text": "An empty wine bottle bearing a pretty label that says, “The Wizard of Wines Winery, Red Dragon Crush, 331422-W”"
+  },
+  {
+   "roll": "94",
+   "text": "A mosaic tile with a multicolored, glazed surface"
+  },
+  {
+   "roll": "95",
+   "text": "A petrified mouse"
+  },
+  {
+   "roll": "96",
+   "text": "A black pirate flag adorned with a dragon’s skull and crossbones"
+  },
+  {
+   "roll": "97",
+   "text": "A tiny mechanical crab or spider that moves about when it’s not being observed"
+  },
+  {
+   "roll": "98",
+   "text": "A glass jar containing lard with a label that reads, “Griffon Grease”"
+  },
+  {
+   "roll": "99",
+   "text": "A wooden box with a ceramic bottom that holds a living worm with a head on each end of its body"
+  },
+  {
+   "roll": "100",
+   "text": "A metal urn containing the ashes of a hero System Reference Document 5.2.1"
+  }
+ ],
+ "magic_items": [
+  {
+   "name": "Bag of Beans",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 211
+  },
+  {
+   "name": "Bag of Devouring",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 212
+  },
+  {
+   "name": "Bag of Holding",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 212
+  },
+  {
+   "name": "Bag of Tricks",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 212
+  },
+  {
+   "name": "Bead of Force",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 212
+  },
+  {
+   "name": "Bead of Nourishment",
+   "category": "Wondrous Item",
+   "rarity": "common",
+   "page": 213
+  },
+  {
+   "name": "Belt of Dwarvenkind",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 213
+  },
+  {
+   "name": "Boots of Elvenkind",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 213
+  },
+  {
+   "name": "Boots of Levitation",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 213
+  },
+  {
+   "name": "Boots of Speed",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 214
+  },
+  {
+   "name": "Boots of Striding and Springing",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 214
+  },
+  {
+   "name": "Boots of the Winterlands",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 214
+  },
+  {
+   "name": "Bowl of Commanding Water Elementals",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 214
+  },
+  {
+   "name": "Bracers of Archery",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 214
+  },
+  {
+   "name": "Bracers of Defense",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 214
+  },
+  {
+   "name": "Brazier of Commanding Fire Elementals",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 214
+  },
+  {
+   "name": "Brooch of Shielding",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 214
+  },
+  {
+   "name": "Broom of Flying",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 214
+  },
+  {
+   "name": "Candle of Invocation",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 214
+  },
+  {
+   "name": "Cape of the Mountebank",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 215
+  },
+  {
+   "name": "Carpet of Flying",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 215
+  },
+  {
+   "name": "Censer of Controlling Air Elementals",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 215
+  },
+  {
+   "name": "Chime of Opening",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 215
+  },
+  {
+   "name": "Circlet of Blasting",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 215
+  },
+  {
+   "name": "Cloak of Arachnida",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 215
+  },
+  {
+   "name": "Cloak of Displacement",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 215
+  },
+  {
+   "name": "Cloak of Elvenkind",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 215
+  },
+  {
+   "name": "Cloak of Invisibility",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 215
+  },
+  {
+   "name": "Cloak of Protection",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 216
+  },
+  {
+   "name": "Cloak of the Bat",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 216
+  },
+  {
+   "name": "Cloak of the Manta Ray",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 216
+  },
+  {
+   "name": "Crystal Ball",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 216
+  },
+  {
+   "name": "Crystal Ball of Mind Reading",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 216
+  },
+  {
+   "name": "Crystal Ball of Telepathy",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 216
+  },
+  {
+   "name": "Crystal Ball of True Seeing",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 216
+  },
+  {
+   "name": "Cube of Force",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 216
+  },
+  {
+   "name": "Cubic Gate",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 216
+  },
+  {
+   "name": "Decanter of Endless Water",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 217
+  },
+  {
+   "name": "Deck of Illusions",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 217
+  },
+  {
+   "name": "Dimensional Shackles",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 218
+  },
+  {
+   "name": "Dragon Orb",
+   "category": "Wondrous Item",
+   "rarity": "artifact",
+   "page": 218
+  },
+  {
+   "name": "Dust of Disappearance",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 219
+  },
+  {
+   "name": "Dust of Dryness",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 219
+  },
+  {
+   "name": "Dust of Sneezing and Choking",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 219
+  },
+  {
+   "name": "Efficient Quiver",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 219
+  },
+  {
+   "name": "Efreeti Bottle",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 220
+  },
+  {
+   "name": "Elemental Gem",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 220
+  },
+  {
+   "name": "Elixir of Health",
+   "category": "Potion",
+   "rarity": "rare",
+   "page": 220
+  },
+  {
+   "name": "Eversmoking Bottle",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 220
+  },
+  {
+   "name": "Eyes of Charming",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 221
+  },
+  {
+   "name": "Eyes of Minute Seeing",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 221
+  },
+  {
+   "name": "Eyes of the Eagle",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 221
+  },
+  {
+   "name": "Folding Boat",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 223
+  },
+  {
+   "name": "Gauntlets of Ogre Power",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 223
+  },
+  {
+   "name": "Gem of Brightness",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 223
+  },
+  {
+   "name": "Gem of Seeing",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 223
+  },
+  {
+   "name": "Gloves of Missile Snaring",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 224
+  },
+  {
+   "name": "Gloves of Swimming and Climbing",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 224
+  },
+  {
+   "name": "Gloves of Thievery",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 224
+  },
+  {
+   "name": "Goggles of Night",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 224
+  },
+  {
+   "name": "Handy Haversack",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 224
+  },
+  {
+   "name": "Hat of Disguise",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 224
+  },
+  {
+   "name": "Hat of Many Spells",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 224
+  },
+  {
+   "name": "Headband of Intellect",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 225
+  },
+  {
+   "name": "Helm of Brilliance",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 225
+  },
+  {
+   "name": "Helm of Comprehending Languages",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 226
+  },
+  {
+   "name": "Helm of Telepathy",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 226
+  },
+  {
+   "name": "Helm of Teleportation",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 226
+  },
+  {
+   "name": "Horn of Blasting",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 226
+  },
+  {
+   "name": "Horn of Valhalla",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 226
+  },
+  {
+   "name": "Horseshoes of a Zephyr",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 226
+  },
+  {
+   "name": "Horseshoes of Speed",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 227
+  },
+  {
+   "name": "Immovable Rod",
+   "category": "Rod",
+   "rarity": "uncommon",
+   "page": 227
+  },
+  {
+   "name": "Instant Fortress",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 227
+  },
+  {
+   "name": "Iron Bands",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 228
+  },
+  {
+   "name": "Iron Flask",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 228
+  },
+  {
+   "name": "Lantern of Revealing",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 228
+  },
+  {
+   "name": "Mantle of Spell Resistance",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 229
+  },
+  {
+   "name": "Manual of Bodily Health",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 229
+  },
+  {
+   "name": "Manual of Gainful Exercise",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 229
+  },
+  {
+   "name": "Manual of Golems",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 229
+  },
+  {
+   "name": "Manual of Quickness of Action",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 230
+  },
+  {
+   "name": "Marvelous Pigments",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 230
+  },
+  {
+   "name": "Medallion of Thoughts",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 230
+  },
+  {
+   "name": "Mirror of Life Trapping",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 230
+  },
+  {
+   "name": "Mysterious Deck",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 231
+  },
+  {
+   "name": "Necklace of Adaptation",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 232
+  },
+  {
+   "name": "Necklace of Fireballs",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 233
+  },
+  {
+   "name": "Necklace of Prayer Beads",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 233
+  },
+  {
+   "name": "Oil of Etherealness",
+   "category": "Potion",
+   "rarity": "rare",
+   "page": 233
+  },
+  {
+   "name": "Oil of Sharpness",
+   "category": "Potion",
+   "rarity": "very rare",
+   "page": 233
+  },
+  {
+   "name": "Oil of Slipperiness",
+   "category": "Potion",
+   "rarity": "uncommon",
+   "page": 233
+  },
+  {
+   "name": "Pearl of Power",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 234
+  },
+  {
+   "name": "Periapt of Health",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 234
+  },
+  {
+   "name": "Periapt of Proof against Poison",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 234
+  },
+  {
+   "name": "Periapt of Wound Closure",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 234
+  },
+  {
+   "name": "Philter of Love",
+   "category": "Potion",
+   "rarity": "uncommon",
+   "page": 234
+  },
+  {
+   "name": "Pipes of Haunting",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 234
+  },
+  {
+   "name": "Pipes of the Sewers",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 234
+  },
+  {
+   "name": "Portable Hole",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 234
+  },
+  {
+   "name": "Potion of Animal Friendship",
+   "category": "Potion",
+   "rarity": "uncommon",
+   "page": 235
+  },
+  {
+   "name": "Potion of Clairvoyance",
+   "category": "Potion",
+   "rarity": "rare",
+   "page": 235
+  },
+  {
+   "name": "Potion of Climbing",
+   "category": "Potion",
+   "rarity": "common",
+   "page": 235
+  },
+  {
+   "name": "Potion of Diminution",
+   "category": "Potion",
+   "rarity": "rare",
+   "page": 235
+  },
+  {
+   "name": "Potion of Flying",
+   "category": "Potion",
+   "rarity": "very rare",
+   "page": 235
+  },
+  {
+   "name": "Potion of Gaseous Form",
+   "category": "Potion",
+   "rarity": "rare",
+   "page": 235
+  },
+  {
+   "name": "Potion of Growth",
+   "category": "Potion",
+   "rarity": "uncommon",
+   "page": 235
+  },
+  {
+   "name": "Potion of Heroism",
+   "category": "Potion",
+   "rarity": "rare",
+   "page": 236
+  },
+  {
+   "name": "Potion of Invisibility",
+   "category": "Potion",
+   "rarity": "rare",
+   "page": 236
+  },
+  {
+   "name": "Potion of Invulnerability",
+   "category": "Potion",
+   "rarity": "rare",
+   "page": 236
+  },
+  {
+   "name": "Potion of Longevity",
+   "category": "Potion",
+   "rarity": "very rare",
+   "page": 236
+  },
+  {
+   "name": "Potion of Mind Reading",
+   "category": "Potion",
+   "rarity": "rare",
+   "page": 236
+  },
+  {
+   "name": "Potion of Poison",
+   "category": "Potion",
+   "rarity": "uncommon",
+   "page": 236
+  },
+  {
+   "name": "Potion of Resistance",
+   "category": "Potion",
+   "rarity": "uncommon",
+   "page": 236
+  },
+  {
+   "name": "Potion of Speed",
+   "category": "Potion",
+   "rarity": "very rare",
+   "page": 236
+  },
+  {
+   "name": "Potion of Vitality",
+   "category": "Potion",
+   "rarity": "very rare",
+   "page": 236
+  },
+  {
+   "name": "Potion of Water Breathing",
+   "category": "Potion",
+   "rarity": "uncommon",
+   "page": 236
+  },
+  {
+   "name": "Ring of Animal Influence",
+   "category": "Ring",
+   "rarity": "rare",
+   "page": 237
+  },
+  {
+   "name": "Ring of Djinni Summoning",
+   "category": "Ring",
+   "rarity": "legendary",
+   "page": 237
+  },
+  {
+   "name": "Ring of Elemental Command",
+   "category": "Ring",
+   "rarity": "legendary",
+   "page": 237
+  },
+  {
+   "name": "Ring of Evasion",
+   "category": "Ring",
+   "rarity": "rare",
+   "page": 238
+  },
+  {
+   "name": "Ring of Feather Falling",
+   "category": "Ring",
+   "rarity": "rare",
+   "page": 238
+  },
+  {
+   "name": "Ring of Free Action",
+   "category": "Ring",
+   "rarity": "rare",
+   "page": 238
+  },
+  {
+   "name": "Ring of Invisibility",
+   "category": "Ring",
+   "rarity": "legendary",
+   "page": 238
+  },
+  {
+   "name": "Ring of Jumping",
+   "category": "Ring",
+   "rarity": "uncommon",
+   "page": 238
+  },
+  {
+   "name": "Ring of Mind Shielding",
+   "category": "Ring",
+   "rarity": "uncommon",
+   "page": 238
+  },
+  {
+   "name": "Ring of Protection",
+   "category": "Ring",
+   "rarity": "rare",
+   "page": 238
+  },
+  {
+   "name": "Ring of Regeneration",
+   "category": "Ring",
+   "rarity": "very rare",
+   "page": 238
+  },
+  {
+   "name": "Ring of Resistance",
+   "category": "Ring",
+   "rarity": "rare",
+   "page": 238
+  },
+  {
+   "name": "Ring of Shooting Stars",
+   "category": "Ring",
+   "rarity": "very rare",
+   "page": 238
+  },
+  {
+   "name": "Ring of Spell Storing",
+   "category": "Ring",
+   "rarity": "rare",
+   "page": 239
+  },
+  {
+   "name": "Ring of Spell Turning",
+   "category": "Ring",
+   "rarity": "legendary",
+   "page": 239
+  },
+  {
+   "name": "Ring of Swimming",
+   "category": "Ring",
+   "rarity": "uncommon",
+   "page": 239
+  },
+  {
+   "name": "Ring of Telekinesis",
+   "category": "Ring",
+   "rarity": "very rare",
+   "page": 239
+  },
+  {
+   "name": "Ring of the Ram",
+   "category": "Ring",
+   "rarity": "rare",
+   "page": 239
+  },
+  {
+   "name": "Ring of Three Wishes",
+   "category": "Ring",
+   "rarity": "legendary",
+   "page": 239
+  },
+  {
+   "name": "Ring of Warmth",
+   "category": "Ring",
+   "rarity": "uncommon",
+   "page": 239
+  },
+  {
+   "name": "Ring of Water Walking",
+   "category": "Ring",
+   "rarity": "uncommon",
+   "page": 239
+  },
+  {
+   "name": "Ring of X-ray Vision",
+   "category": "Ring",
+   "rarity": "rare",
+   "page": 239
+  },
+  {
+   "name": "Robe of Eyes",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 240
+  },
+  {
+   "name": "Robe of Scintillating Colors",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 240
+  },
+  {
+   "name": "Robe of Stars",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 240
+  },
+  {
+   "name": "Robe of the Archmagi",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 240
+  },
+  {
+   "name": "Robe of Useful Items",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 240
+  },
+  {
+   "name": "Rod of Absorption",
+   "category": "Rod",
+   "rarity": "very rare",
+   "page": 241
+  },
+  {
+   "name": "Rod of Alertness",
+   "category": "Rod",
+   "rarity": "very rare",
+   "page": 241
+  },
+  {
+   "name": "Rod of Lordly Might",
+   "category": "Rod",
+   "rarity": "legendary",
+   "page": 241
+  },
+  {
+   "name": "Rod of Resurrection",
+   "category": "Rod",
+   "rarity": "legendary",
+   "page": 242
+  },
+  {
+   "name": "Rod of Rulership",
+   "category": "Rod",
+   "rarity": "rare",
+   "page": 242
+  },
+  {
+   "name": "Rod of Security",
+   "category": "Rod",
+   "rarity": "very rare",
+   "page": 242
+  },
+  {
+   "name": "Rope of Climbing",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 242
+  },
+  {
+   "name": "Rope of Entanglement",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 242
+  },
+  {
+   "name": "Scarab of Protection",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 243
+  },
+  {
+   "name": "Sending Stones",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 243
+  },
+  {
+   "name": "Slippers of Spider Climbing",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 244
+  },
+  {
+   "name": "Sovereign Glue",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 244
+  },
+  {
+   "name": "Sphere of Annihilation",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 244
+  },
+  {
+   "name": "Staff of Charming",
+   "category": "Staff",
+   "rarity": "rare",
+   "page": 245
+  },
+  {
+   "name": "Staff of Fire",
+   "category": "Staff",
+   "rarity": "very rare",
+   "page": 245
+  },
+  {
+   "name": "Staff of Frost",
+   "category": "Staff",
+   "rarity": "very rare",
+   "page": 245
+  },
+  {
+   "name": "Staff of Healing",
+   "category": "Staff",
+   "rarity": "rare",
+   "page": 245
+  },
+  {
+   "name": "Staff of Power",
+   "category": "Staff",
+   "rarity": "very rare",
+   "page": 245
+  },
+  {
+   "name": "Staff of Striking",
+   "category": "Staff",
+   "rarity": "very rare",
+   "page": 246
+  },
+  {
+   "name": "Staff of Swarming Insects",
+   "category": "Staff",
+   "rarity": "rare",
+   "page": 246
+  },
+  {
+   "name": "Staff of the Magi",
+   "category": "Staff",
+   "rarity": "legendary",
+   "page": 246
+  },
+  {
+   "name": "Staff of the Python",
+   "category": "Staff",
+   "rarity": "uncommon",
+   "page": 247
+  },
+  {
+   "name": "Staff of the Woodlands",
+   "category": "Staff",
+   "rarity": "rare",
+   "page": 247
+  },
+  {
+   "name": "Staff of Thunder and Lightning",
+   "category": "Staff",
+   "rarity": "very rare",
+   "page": 247
+  },
+  {
+   "name": "Staff of Withering",
+   "category": "Staff",
+   "rarity": "rare",
+   "page": 248
+  },
+  {
+   "name": "Stone of Controlling Earth Elementals",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 248
+  },
+  {
+   "name": "Stone of Good Luck (Luckstone)",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 248
+  },
+  {
+   "name": "Talisman of Pure Good",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 248
+  },
+  {
+   "name": "Talisman of the Sphere",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 249
+  },
+  {
+   "name": "Talisman of Ultimate Evil",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 249
+  },
+  {
+   "name": "Tome of Clear Thought",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 249
+  },
+  {
+   "name": "Tome of Leadership and Influence",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 249
+  },
+  {
+   "name": "Tome of Understanding",
+   "category": "Wondrous Item",
+   "rarity": "very rare",
+   "page": 250
+  },
+  {
+   "name": "Universal Solvent",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 250
+  },
+  {
+   "name": "Wand of Binding",
+   "category": "Wand",
+   "rarity": "rare",
+   "page": 250
+  },
+  {
+   "name": "Wand of Enemy Detection",
+   "category": "Wand",
+   "rarity": "rare",
+   "page": 250
+  },
+  {
+   "name": "Wand of Fear",
+   "category": "Wand",
+   "rarity": "rare",
+   "page": 250
+  },
+  {
+   "name": "Wand of Fireballs",
+   "category": "Wand",
+   "rarity": "rare",
+   "page": 250
+  },
+  {
+   "name": "Wand of Lightning Bolts",
+   "category": "Wand",
+   "rarity": "rare",
+   "page": 251
+  },
+  {
+   "name": "Wand of Magic Detection",
+   "category": "Wand",
+   "rarity": "uncommon",
+   "page": 251
+  },
+  {
+   "name": "Wand of Magic Missiles",
+   "category": "Wand",
+   "rarity": "uncommon",
+   "page": 251
+  },
+  {
+   "name": "Wand of Paralysis",
+   "category": "Wand",
+   "rarity": "rare",
+   "page": 251
+  },
+  {
+   "name": "Wand of Polymorph",
+   "category": "Wand",
+   "rarity": "very rare",
+   "page": 251
+  },
+  {
+   "name": "Wand of Secrets",
+   "category": "Wand",
+   "rarity": "uncommon",
+   "page": 251
+  },
+  {
+   "name": "Wand of the War Mage, +1, +2, or +3",
+   "category": "Wand",
+   "rarity": "uncommon",
+   "page": 251
+  },
+  {
+   "name": "Wand of Web",
+   "category": "Wand",
+   "rarity": "uncommon",
+   "page": 251
+  },
+  {
+   "name": "Wand of Wonder",
+   "category": "Wand",
+   "rarity": "rare",
+   "page": 251
+  },
+  {
+   "name": "Well of Many Worlds",
+   "category": "Wondrous Item",
+   "rarity": "legendary",
+   "page": 253
+  },
+  {
+   "name": "Wind Fan",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 253
+  },
+  {
+   "name": "Winged Boots",
+   "category": "Wondrous Item",
+   "rarity": "uncommon",
+   "page": 253
+  },
+  {
+   "name": "Wings of Flying",
+   "category": "Wondrous Item",
+   "rarity": "rare",
+   "page": 253
+  }
+ ]
+}
