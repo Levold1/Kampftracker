@@ -53,10 +53,10 @@ class MonsterApp(tk.Tk):
         left.pack(side="left", fill="y")
         left.pack_propagate(False)
         ttk.Label(left, text="Suchergebnisse").pack(anchor="w")
+        ttk.Button(left, text="Zum Encounter hinzufügen", command=self.add_selected).pack(fill="x", pady=2)
         self.results = tk.Listbox(left, height=28)
         self.results.pack(fill="both", expand=True, pady=2)
         self.results.bind("<<ListboxSelect>>", lambda e: self.show_detail())
-        ttk.Button(left, text="Zum Encounter hinzufügen", command=self.add_selected).pack(fill="x", pady=2)
 
         mid = ttk.Frame(main)
         mid.pack(side="left", fill="both", expand=True, padx=6)
