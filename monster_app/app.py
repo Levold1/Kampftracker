@@ -100,6 +100,10 @@ class MonsterApp(tk.Tk):
         self.dmg_var = tk.IntVar(value=0)
         ttk.Entry(dmg_frame, textvariable=self.dmg_var, width=6).pack(side="left", padx=4)
         ttk.Button(dmg_frame, text="Auf Auswahl anwenden", command=self.apply_damage).pack(side="left", padx=4)
+        ttk.Label(dmg_frame, text="HP direkt setzen auf:").pack(side="left", padx=(12, 2))
+        self.hp_var = tk.IntVar(value=0)
+        ttk.Entry(dmg_frame, textvariable=self.hp_var, width=6).pack(side="left", padx=4)
+        ttk.Button(dmg_frame, text="HP setzen", command=self.set_hp).pack(side="left", padx=4)
         ttk.Button(dmg_frame, text="Ausgewähltes entfernen (besiegt)", command=self.remove_combatant).pack(side="left", padx=4)
 
         self.refresh_results()
@@ -242,6 +246,13 @@ class MonsterApp(tk.Tk):
             return
         amount = self.dmg_var.get()
         c["hp"] = max(0, min(c["max_hp"], c["hp"] - amount))
+        self.refresh_tracker()
+
+    def set_hp(self):
+        c = self._selected_combatant()
+        if not c:
+            return
+        c["hp"] = max(0, min(c["max_hp"], self.hp_var.get()))
         self.refresh_tracker()
 
     def remove_combatant(self):
