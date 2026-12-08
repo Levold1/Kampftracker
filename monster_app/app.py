@@ -5,7 +5,7 @@ import tkinter as tk
 from tkinter import messagebox, simpledialog, ttk
 
 from encounter import adjusted_xp, difficulty, equivalent_cr, total_cr, total_xp
-from treasure import load_treasure, roll_coins, roll_magic_item, roll_trinket
+from treasure import load_treasure, propose_encounter_loot, roll_coins, roll_magic_item, roll_trinket
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_FILE = os.path.join(BASE_DIR, "monsters.json")
@@ -272,7 +272,10 @@ class MonsterApp(tk.Tk):
         win.geometry("400x220")
         self.treasure_text = tk.Text(win, wrap="word", height=10)
         self.treasure_text.pack(fill="both", expand=True, padx=8, pady=8)
-        ttk.Button(win, text="Neu würfeln", command=lambda: self.roll_treasure(win)).pack(pady=4)
+        btns = ttk.Frame(win)
+        btns.pack(pady=4)
+        ttk.Button(btns, text="Neu würfeln", command=lambda: self.roll_treasure(win)).pack(side="left", padx=4)
+        ttk.Button(btns, text="Schatz passend zum Encounter", command=lambda: self.roll_encounter_treasure(win)).pack(side="left", padx=4)
         self.roll_treasure(win)
 
     def roll_treasure(self, win):
@@ -295,6 +298,19 @@ class MonsterApp(tk.Tk):
         ]
         self.treasure_text.delete("1.0", "end")
         self.treasure_text.insert("1.0", "\n\n".join(lines))
+
+    def roll_encounter_treasure(self, win):
+        if not self.encounter:
+            messagebox.showinfo("Hinweis", "Erst Monster zum Encounter hinzufügen.")
+            return
+        proposal = propose_encounter_loot(self.encounter)
+        lines = [f"Encounter-Schatz ({len(proposal['loot'])} Monster, HG gesamt {proposal['total_cr']:g}):", ""]
+        for e in proposal["loot"]:
+            lines.append(f"• {e['monster']} (HG {e['cr']}) → {e['rarity']}: {e['item']['name']}")
+            lines.append(f"    Trinket (W100={e['trinket']['roll']}): {e['trinket']['text']}")
+        lines += ["", f"Münzen gesamt: {proposal['coins']} GP"]
+        self.treasure_text.delete("1.0", "end")
+        self.treasure_text.insert("1.0", "\n".join(lines))
 
     def set_hp(self):
         c = self._selected_combatant()
