@@ -6,6 +6,8 @@ Auf dem Mac einmalig:
 Danach liegt Kampftracker.app im Ordner 'dist/' und kann per Doppelklick
 gestartet, ins Dock gezogen oder auf den Schreibtisch verschoben werden.
 """
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 from setuptools import setup
 
 APP = ["app.py"]
