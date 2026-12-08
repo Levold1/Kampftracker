@@ -13,8 +13,11 @@ Desktop-App (Python + Tkinter, nur Standardbibliothek) auf Basis der SRD 5.2.1
 - Schatzgenerator auf SRD-Basis: W100-Trinket-Tabelle, zufälliges Magieitem nach Seltenheit (195 SRD-Items), freier Münzwurf
 
 ## Start (macOS)
-    python3 parse_srd.py        # einmalig: monsters.json aus der SRD-PDF erzeugen
-    python3 app.py              # App starten (python3 von python.org oder Homebrew bringt Tkinter mit)
+1. Doppelklick auf `Kampftracker.command` im Repo-Ordner (Terminal öffnet sich, App startet).
+   Alternativ im Terminal: `python3 monster_app/app.py`
+2. Einmalig: `python3 monster_app/parse_srd.py` (monsters.json aus der SRD-PDF erzeugen)
+
+Voraussetzung: python3 mit Tkinter (python.org oder `brew install python-tk`).
 
 ## Tests
     python3 test_encounter.py
