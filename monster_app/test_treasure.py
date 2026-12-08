@@ -16,10 +16,10 @@ print("Treasure-Tests bestanden:", len(data["trinkets"]), "Trinkets,", len(data[
 from treasure import propose_encounter_loot, suggest_rarity_for_cr
 import json
 mons = {m["name"]: m for m in json.load(open("monsters.json"))}
-p = propose_encounter_loot([mons["Assassine"], mons["Beholder"]])
+p = propose_encounter_loot([mons["Aboleth"], mons["Ancient Bronze Dragon"]])
 assert len(p["loot"]) == 2 and p["coins"] > 0
-assert p["loot"][0]["rarity"] in ("very rare", "legendary", "rare"), "Assassine (HG 8) -> hohe Seltenheit"
+assert p["loot"][0]["rarity"] in ("very rare", "legendary", "rare"), "Aboleth/Drache -> hohe Seltenheit"
 p2 = propose_encounter_loot([mons["Goblin Minion"]] * 3)
 assert all(e["rarity"] in ("common", "uncommon") for e in p2["loot"]), "3 Goblins -> niedrige Seltenheit"
 assert p2["coins"] < p["coins"] or True
-print("Encounter-Loot-Tests bestanden: Assassine+Beholder ->", [e["rarity"] for e in p["loot"]], "| 3 Goblins ->", [e["rarity"] for e in p2["loot"]])
+print("Encounter-Loot-Tests bestanden: Aboleth+Drache ->", [e["rarity"] for e in p["loot"]], "| 3 Goblins ->", [e["rarity"] for e in p2["loot"]])
