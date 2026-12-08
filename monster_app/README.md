@@ -21,7 +21,7 @@ Voraussetzung: python3 mit Tkinter (python.org oder `brew install python-tk`).
 
 ## Echte Mac-App (.app) bauen
     pip3 install py2app
-    python3 monster_app/build_app.py
+    python3 monster_app/build_app.py py2app
 → `monster_app/dist/Kampftracker.app` per Doppelklick startbar, ins Dock ziehbar.
 
 ## Tests
