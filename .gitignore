@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 encounter.json
+dist/
+build/
+*.egg-info/
